@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Add New Contact - Contact Directory</title><link rel="icon" href="images/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header><div class="header-content"><img src="images/logo.svg" alt="Contact Directory Logo" class="site-logo"><div><h1>College Contact Directory</h1><p>First Year Engineering - Quick Contacts &amp; Information Portal</p></div></div></header>
+  <nav><ul><li><a href="index.html">Contact Directory</a></li><li><a href="departments.html">Departments &amp; Helpdesk</a></li><li><a href="add-contact.html" class="active">Add New Contact</a></li><li><a href="about.html">About &amp; Support</a></li></ul></nav>
+  <main>
+    <section class="page-intro"><h2>Add a New Contact</h2><p>Fill out the form below to submit a new student, faculty, or lab contact. Need help? Visit the <a href="about.html">About &amp; Support</a> page.</p></section>
+    <section class="form-box"><h3>Contact Details Form</h3>
+      <form id="addContactForm" onsubmit="handleAddContact(event)">
+        <div class="form-group"><label for="fullName">Full Name *</label><input type="text" id="fullName" name="fullName" placeholder="e.g. Rohan Verma" required></div>
+        <div class="form-group"><label for="phoneNumber">Phone Number *</label><input type="tel" id="phoneNumber" name="phoneNumber" placeholder="e.g. +91 98765 12345" required></div>
+        <div class="form-group"><label for="emailAddress">Email Address *</label><input type="email" id="emailAddress" name="emailAddress" placeholder="e.g. rohan.verma@college.edu" required></div>
+        <div class="form-group"><label for="category">Category / Role *</label><select id="category" name="category" required><option value="">-- Select Category --</option><option value="Faculty">Faculty</option><option value="Student">Student</option><option value="Lab Staff">Lab Staff</option><option value="Helpdesk">Helpdesk</option></select></div>
+        <div class="form-group"><label for="notes">Additional Notes (Optional)</label><textarea id="notes" name="notes" rows="3" placeholder="Office room number, subject taught, or timings..."></textarea></div>
+        <div class="form-buttons"><button type="submit" class="btn-submit">Save Contact</button><button type="reset" class="btn-reset">Clear Form</button></div>
+      </form>
+      <div id="successMsg" class="success-message"><strong>Contact Submitted Successfully!</strong><br>Details recorded: <span id="savedDetails"></span></div>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 College Contact Directory | First Year Engineering Mini Project</p><p><a href="index.html">Home</a> | <a href="departments.html">Departments</a> | <a href="add-contact.html">Add Contact</a> | <a href="about.html">About</a></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

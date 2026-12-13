@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Directory - Home</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <img src="images/logo.svg" alt="Contact Directory Logo" class="site-logo">
+      <div>
+        <h1>College Contact Directory</h1>
+        <p>First Year Engineering - Quick Contacts &amp; Information Portal</p>
+      </div>
+    </div>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active">Contact Directory</a></li>
+      <li><a href="departments.html">Departments &amp; Helpdesk</a></li>
+      <li><a href="add-contact.html">Add New Contact</a></li>
+      <li><a href="about.html">About &amp; Support</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section class="page-intro">
+      <h2>All Contacts</h2>
+      <p>Find phone numbers and email addresses for faculty members, lab coordinators, and classmates below. Click any phone number or email to reach them directly, or <a href="departments.html">view department contacts in a table</a>.</p>
+    </section>
+    <section class="search-section">
+      <div class="search-box">
+        <label for="searchInput"><strong>Search:</strong></label>
+        <input type="text" id="searchInput" onkeyup="filterContacts()" placeholder="Type a name, role, or email...">
+      </div>
+      <a href="add-contact.html" class="btn-link">+ Add New Contact</a>
+    </section>
+    <section class="contact-grid" id="contactList">
+      <div class="contact-card">
+        <img src="images/avatar1.svg" alt="Profile icon of Dr. Rajesh Sharma" class="profile-icon">
+        <div class="contact-info"><h3>Dr. Rajesh Sharma</h3><span class="contact-role">Faculty - Computer Engineering</span><p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p><p><strong>Email:</strong> <a href="mailto:rajesh.sharma@college.edu">rajesh.sharma@college.edu</a></p></div>
+      </div>
+      <div class="contact-card">
+        <img src="images/avatar2.svg" alt="Profile icon of Prof. Sneha Kulkarni" class="profile-icon">
+        <div class="contact-info"><h3>Prof. Sneha Kulkarni</h3><span class="contact-role">Faculty - Engineering Mathematics</span><p><strong>Phone:</strong> <a href="tel:+919822334455">+91 98223 34455</a></p><p><strong>Email:</strong> <a href="mailto:sneha.kulkarni@college.edu">sneha.kulkarni@college.edu</a></p></div>
+      </div>
+      <div class="contact-card">
+        <img src="images/avatar3.svg" alt="Profile icon of Aarav Patel" class="profile-icon">
+        <div class="contact-info"><h3>Aarav Patel</h3><span class="contact-role">Class Representative (FE-A)</span><p><strong>Phone:</strong> <a href="tel:+919765432109">+91 97654 32109</a></p><p><strong>Email:</strong> <a href="mailto:aarav.patel@student.edu">aarav.patel@student.edu</a></p></div>
+      </div>
+      <div class="contact-card">
+        <img src="images/avatar4.svg" alt="Profile icon of Priya Nair" class="profile-icon">
+        <div class="contact-info"><h3>Priya Nair</h3><span class="contact-role">Coding Club Coordinator</span><p><strong>Phone:</strong> <a href="tel:+919811223344">+91 98112 23344</a></p><p><strong>Email:</strong> <a href="mailto:priya.nair@student.edu">priya.nair@student.edu</a></p></div>
+      </div>
+      <div class="contact-card">
+        <img src="images/avatar5.svg" alt="Profile icon of Vikram Joshi" class="profile-icon">
+        <div class="contact-info"><h3>Vikram Joshi</h3><span class="contact-role">Computer Lab Assistant</span><p><strong>Phone:</strong> <a href="tel:+919890112233">+91 98901 12233</a></p><p><strong>Email:</strong> <a href="mailto:vikram.lab@college.edu">vikram.lab@college.edu</a></p></div>
+      </div>
+      <div class="contact-card">
+        <img src="images/avatar6.svg" alt="Profile icon of Meera Deshmukh" class="profile-icon">
+        <div class="contact-info"><h3>Meera Deshmukh</h3><span class="contact-role">Student Helpdesk Officer</span><p><strong>Phone:</strong> <a href="tel:+919730001122">+91 97300 01122</a></p><p><strong>Email:</strong> <a href="mailto:meera.helpdesk@college.edu">meera.helpdesk@college.edu</a></p></div>
+      </div>
+    </section>
+    <p id="noResults" class="no-results">No matching contacts found. Try a different search term.</p>
+  </main>
+  <footer>
+    <p>&copy; 2026 College Contact Directory | First Year Engineering Mini Project</p>
+    <p><a href="index.html">Home</a> | <a href="departments.html">Departments</a> | <a href="add-contact.html">Add Contact</a> | <a href="about.html">About</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

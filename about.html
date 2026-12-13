@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About &amp; Support - Contact Directory</title><link rel="icon" href="images/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header><div class="header-content"><img src="images/logo.svg" alt="Contact Directory Logo" class="site-logo"><div><h1>College Contact Directory</h1><p>First Year Engineering - Quick Contacts &amp; Information Portal</p></div></div></header>
+  <nav><ul><li><a href="index.html">Contact Directory</a></li><li><a href="departments.html">Departments &amp; Helpdesk</a></li><li><a href="add-contact.html">Add New Contact</a></li><li><a href="about.html" class="active">About &amp; Support</a></li></ul></nav>
+  <main>
+    <section class="page-intro"><h2>About This Website</h2><p>This Contact Directory was built as a First Year Engineering mini project using <strong>HTML5</strong>, <strong>CSS3</strong>, and <strong>JavaScript</strong>.</p></section>
+    <section class="info-card"><h3>Pages Included in This Website</h3><ul>
+      <li><a href="index.html">Contact Directory (Home)</a> - Displays contact cards, profile icons, emails, and live search.</li>
+      <li><a href="departments.html">Departments &amp; Helpdesk</a> - Organizes faculty and office contacts in a table.</li>
+      <li><a href="add-contact.html">Add New Contact</a> - Provides a validated HTML form.</li>
+      <li><a href="about.html">About &amp; Support</a> - Explains the project and includes a support form.</li>
+    </ul></section>
+    <section class="form-box"><h3>Report an Incorrect Number or Send Feedback</h3>
+      <form id="feedbackForm" onsubmit="handleFeedback(event)">
+        <div class="form-group"><label for="senderName">Your Name *</label><input type="text" id="senderName" placeholder="Enter your name" required></div>
+        <div class="form-group"><label for="senderEmail">Your Email *</label><input type="email" id="senderEmail" placeholder="Enter your email" required></div>
+        <div class="form-group"><label for="messageText">Message *</label><textarea id="messageText" rows="3" placeholder="Write your message or correction..." required></textarea></div>
+        <div class="form-buttons"><button type="submit" class="btn-submit">Send Message</button><button type="reset" class="btn-reset">Reset</button></div>
+      </form>
+      <div id="feedbackSuccess" class="success-message">Thank you, <span id="feedbackUser"></span>! Your message has been received.</div>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 College Contact Directory | First Year Engineering Mini Project</p><p><a href="index.html">Home</a> | <a href="departments.html">Departments</a> | <a href="add-contact.html">Add Contact</a> | <a href="about.html">About</a></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
